@@ -1,4 +1,4 @@
-This document is a brain dump from the stuff I've been working on lately around data types. Instances to come on a separate issue.
+This document is a brain dump from the stuff I've been working on lately around data types. Instances to come on a separate page.
 
 # Data types
 
