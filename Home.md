@@ -1,5 +1,5 @@
-# Welcome to the Katz wiki!
+# Welcome to the Kategory wiki!
 
-All the project information can be found in the [README](https://github.com/FineCinnamon/Katz/blob/master/README.md).
+All the project information can be found in the [README](https://github.com/kategory/kategory/blob/master/README.md).
 
-[LICENSES](https://github.com/FineCinnamon/Katz/blob/master/LICENSE)
+[LICENSES](https://github.com/kategory/kategory/blob/master/LICENSE)
