@@ -2,12 +2,12 @@ This document is a brain dump from the stuff I've been working on lately around 
 
 # Data types
 
-Example: https://github.com/FineCinnamon/Katz/blob/master/katz/src/main/kotlin/katz/data/WriterT.kt
+Example: https://github.com/kategory/kategory/blob/master/kategory/src/main/kotlin/kategory/data/WriterT.kt
 
 The file reads as follows:
 
 ## package
-package katz // we want all imports together for now
+package kategory // we want all imports together for now
 
 ## alias
 typealias MyTypeKind<...> = HK_N_<MyType.F, ...> // This defines the higher kind this type belongs to. _N_ is the number of parameters in ...
@@ -48,7 +48,7 @@ One common pattern used for smart constructors is overloading the invoke operato
 
 TEMPORARY HACK. ONLY AVAILABLE FOR NON-PARAMETRIZED INSTANCES:
 
-Example: https://github.com/FineCinnamon/Katz/blob/master/katz/src/main/kotlin/katz/data/NonEmptyList.kt#L62
+Example: https://github.com/kategory/kategory/blob/master/kategory/src/main/kotlin/kategory/data/NonEmptyList.kt#L62
 
 GlobalInstance<A: Typeclass> is a helper that takes the Typeclass defined by A and adds it to a global map. This makes it available to be found using the global injection functions like monad() or functor().
 
