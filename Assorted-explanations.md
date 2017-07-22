@@ -7,3 +7,7 @@ https://github.com/JorgeCastilloPrz/KotlinAndroidFunctional/pull/2#issue-2432589
 * Emulating implicit typeclasses
 
 https://github.com/kategory/kategory/pull/129#issuecomment-315710452
+
+* Partial type application using extension functions
+
+https://github.com/kategory/kategory/pull/141
