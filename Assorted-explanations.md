@@ -11,3 +11,7 @@ https://github.com/kategory/kategory/pull/129#issuecomment-315710452
 * Partial type application using extension functions
 
 https://github.com/kategory/kategory/pull/141
+
+* Working with Combined types
+
+https://github.com/kategory/kategory/pull/150#issuecomment-318416664
