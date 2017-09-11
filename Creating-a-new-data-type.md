@@ -2,7 +2,7 @@ This document is a brain dump from the stuff I've been working on lately around 
 
 # Data types
 
-Example: https://github.com/kategory/kategory-core/blob/master/kategory/src/main/kotlin/kategory/data/WriterT.kt
+Example: https://github.com/kategory/kategory/blob/master/kategory-core/src/main/kotlin/kategory/data/WriterT.kt
 
 The file reads as follows:
 
@@ -48,7 +48,7 @@ One common pattern used for smart constructors is overloading the invoke operato
 
 TEMPORARY HACK. ONLY AVAILABLE FOR NON-PARAMETRIZED INSTANCES:
 
-Example: https://github.com/kategory/kategory-core/blob/master/kategory/src/main/kotlin/kategory/data/NonEmptyList.kt#L62
+Example: https://github.com/kategory/kategory/blob/master/kategory/src/main/kotlin/kategory-core/data/NonEmptyList.kt#L62
 
 GlobalInstance<A: Typeclass> is a helper that takes the Typeclass defined by A and adds it to a global map. This makes it available to be found using the global injection functions like monad() or functor().
 
