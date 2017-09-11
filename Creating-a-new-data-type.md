@@ -2,7 +2,7 @@ This document is a brain dump from the stuff I've been working on lately around 
 
 # Data types
 
-Example: https://github.com/kategory-core/kategory/blob/master/kategory/src/main/kotlin/kategory/data/WriterT.kt
+Example: https://github.com/kategory/kategory-core/blob/master/kategory/src/main/kotlin/kategory/data/WriterT.kt
 
 The file reads as follows:
 
