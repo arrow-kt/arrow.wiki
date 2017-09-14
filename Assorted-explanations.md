@@ -15,3 +15,7 @@ https://github.com/kategory/kategory/pull/141
 * Working with Combined types
 
 https://github.com/kategory/kategory/pull/150#issuecomment-318416664
+
+* Thinking generically
+
+https://imgur.com/a/QgX3W
