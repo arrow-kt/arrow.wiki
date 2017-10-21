@@ -48,14 +48,6 @@ The companion object's duty is to hold all the smart constructors for the variat
 
 One common pattern used for smart constructors is overloading the invoke operator. The operator can be inlined, which enables reified generics. With reified generics, you can call the methods used for global injection of typeclass instances. This methods are named after the typeclass, so you can use monad(), foldable(), applicable()... 
 
-#### injection of typeclass instances
-
-TEMPORARY HACK. ONLY AVAILABLE FOR NON-PARAMETRIZED INSTANCES:
-
-Example: https://github.com/kategory/kategory/blob/master/kategory/src/main/kotlin/kategory-core/data/NonEmptyList.kt#L62
-
-GlobalInstance<A: Typeclass> is a helper that takes the Typeclass defined by A and adds it to a global map. This makes it available to be found using the global injection functions like monad() or functor().
-
 ## instance methods
 
 Generally recommended to implement map and flatMap here. Other useful methods are fold, foldr/foldl, traverse, extract, and coflatMap.
@@ -63,3 +55,10 @@ Generally recommended to implement map and flatMap here. Other useful methods ar
 These will be used by the typeclass instances directly, and can be enhanced from the required canonical implementation.
 
 If the method signatures match those of their intended typeclasses, the annotation @deriving can be used to generate the typeclass instance.
+
+#### global lookup of typeclass instances
+NOTE: Typeclass objects can be now generated using the @deriving annotation. This section is kept to understand the generated code, and for cases where generation isn't possible:
+
+Example: https://github.com/kategory/kategory/blob/master/kategory-core/src/main/kotlin/kategory/instances/WriterTInstances.kt#L3
+
+The annotation @instance is used to create instance object that can be looked up globaly by naming convention. Using @instance helps keeping that naming convention. Any typeclass written manually must be called <Datatype><TypeClass>Instance, for example `WriterTFunctorInstance` or `IOMonadInstance`.
