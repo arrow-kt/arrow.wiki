@@ -10,7 +10,7 @@ https://github.com/kategory/kategory/pull/129#issuecomment-315710452
 
 * Partial type application using extension functions
 
-https://github.com/kategory/kategory/pull/141
+https://github.com/kategory/kategory/pull/141#pullrequestreview-51631449
 
 * Working with Combined types
 
